@@ -61,6 +61,7 @@ Stay tuned for updates and new additions to the collection of LLM WebUIs.
 - [next-vibe (unbottled.ai)](https://github.com/techfreaque/next-vibe)
 - [Whizi](https://whizi.io/) - Web, iOS and Android chat UI for GPT, Claude, Gemini, Grok and 280+ other models, with file chat and image and video generation.
 - [ezragodev/modevc-radar-mcp](https://github.com/ezragodev/modevc-radar-mcp) - MIT-licensed MCP server providing structured VC directory lookups, SEC Form D/ADV queries, and LLM token cost calculators (`https://modevc.com/api/mcp`).
+- [Morse](https://trymorse.ai/) - Web chat UI for a catalog led by uncensored open-weight models (GLM, DeepSeek, Kimi, Gemma) alongside standard ones; private, with zero data retention on every model, and the same models through an OpenAI-compatible API.
 
 
 ## 📎 Installation Guides
