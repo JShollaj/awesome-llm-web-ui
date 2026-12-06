@@ -64,6 +64,7 @@ Stay tuned for updates and new additions to the collection of LLM WebUIs.
 - [Morse](https://trymorse.ai/) - Web chat UI for a catalog led by uncensored open-weight models (GLM, DeepSeek, Kimi, Gemma) alongside standard ones; private, with zero data retention on every model, and the same models through an OpenAI-compatible API.
 - [Detent UI](https://github.com/ds-spec/detent-ui) - MIT-licensed React components for building LLM chat UIs: prompt box, model picker, voice note and agent diff review, installed with the shadcn CLI.
 - [NotHoly](https://notholy.com/) - Web chat UI for abliterated and uncensored models aimed at offensive security work; the same models are available through an OpenAI-compatible and Anthropic-compatible API.
+- [YPipe](https://ypipe.com/) - Local-first desktop and Docker AI platform by iunera for compact on-premise models (Ollama, llama.cpp, vLLM) with 1-click MCP Couplings (bundled Node.js, Python `uv`, and Java JBang runtimes) and scoped RAG (`KnowledgePipe Context`).
 
 
 ## 📎 Installation Guides
