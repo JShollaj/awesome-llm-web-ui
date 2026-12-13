@@ -65,6 +65,7 @@ Stay tuned for updates and new additions to the collection of LLM WebUIs.
 - [Detent UI](https://github.com/ds-spec/detent-ui) - MIT-licensed React components for building LLM chat UIs: prompt box, model picker, voice note and agent diff review, installed with the shadcn CLI.
 - [NotHoly](https://notholy.com/) - Web chat UI for abliterated and uncensored models aimed at offensive security work; the same models are available through an OpenAI-compatible and Anthropic-compatible API.
 - [YPipe](https://ypipe.com/) - Local-first desktop and Docker AI platform by iunera for compact on-premise models (Ollama, llama.cpp, vLLM) with 1-click MCP Couplings (bundled Node.js, Python `uv`, and Java JBang runtimes) and scoped RAG (`KnowledgePipe Context`).
+- [Atlara](https://atlara.ai/) - Local-first desktop AI assistant that runs open models on your own computer; the same OpenAI-compatible API serves open models plus Claude, GPT and Gemini in the cloud.
 
 
 ## 📎 Installation Guides
