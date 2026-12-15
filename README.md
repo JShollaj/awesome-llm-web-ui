@@ -67,6 +67,7 @@ Stay tuned for updates and new additions to the collection of LLM WebUIs.
 - [YPipe](https://ypipe.com/) - Local-first desktop and Docker AI platform by iunera for compact on-premise models (Ollama, llama.cpp, vLLM) with 1-click MCP Couplings (bundled Node.js, Python `uv`, and Java JBang runtimes) and scoped RAG (`KnowledgePipe Context`).
 - [Atlara](https://atlara.ai/) - Local-first desktop AI assistant that runs open models on your own computer; the same OpenAI-compatible API serves open models plus Claude, GPT and Gemini in the cloud.
 - [kwant](https://github.com/alexsergivan/kwant) - Self-hosted web app for a team of AI bots in one Rust binary: bots hand work to each other with @mentions, run on Ollama or your own AI accounts, and risky steps wait for your approval.
+- [TulipFarm](https://github.com/TulipFarm/tulipfarm) - AGPL-3.0, self-hostable web workspace where AI agents work from your business tables, files and connected tools (Slack, Google Workspace, GitHub, Atlassian) on Anthropic, OpenAI, Google, xAI or local Ollama/LM Studio models, and steps you choose wait for your approval.
 
 
 ## 📎 Installation Guides
