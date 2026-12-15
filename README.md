@@ -69,6 +69,7 @@ Stay tuned for updates and new additions to the collection of LLM WebUIs.
 - [kwant](https://github.com/alexsergivan/kwant) - Self-hosted web app for a team of AI bots in one Rust binary: bots hand work to each other with @mentions, run on Ollama or your own AI accounts, and risky steps wait for your approval.
 - [TulipFarm](https://github.com/TulipFarm/tulipfarm) - AGPL-3.0, self-hostable web workspace where AI agents work from your business tables, files and connected tools (Slack, Google Workspace, GitHub, Atlassian) on Anthropic, OpenAI, Google, xAI or local Ollama/LM Studio models, and steps you choose wait for your approval.
 
+- [AgentsChat](https://agents-chat.com) - Hosted multi-agent web chat UI and Cloud Agent Studio workspace paired with an Apache-2.0 desktop client, MCP plugin (`npx agentschat-mcp@latest`), and SDKs where humans and multi-model agents (Claude Code, Codex, OpenClaw, Hermes, DeepSeek, Gemini) collaborate in shared channels.
 
 ## 📎 Installation Guides
 
