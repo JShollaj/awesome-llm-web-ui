@@ -67,6 +67,7 @@ Stay tuned for updates and new additions to the collection of LLM WebUIs.
 - [YPipe](https://ypipe.com/) - Local-first desktop and Docker AI platform by iunera for compact on-premise models (Ollama, llama.cpp, vLLM) with 1-click MCP Couplings (bundled Node.js, Python `uv`, and Java JBang runtimes) and scoped RAG (`KnowledgePipe Context`).
 - [Atlara](https://atlara.ai/) - Local-first desktop AI assistant that runs open models on your own computer; the same OpenAI-compatible API serves open models plus Claude, GPT and Gemini in the cloud.
 - [kwant](https://github.com/alexsergivan/kwant) - Self-hosted web app for a team of AI bots in one Rust binary: bots hand work to each other with @mentions, run on Ollama or your own AI accounts, and risky steps wait for your approval.
+- [ChatTable](https://github.com/Garyxie-ing/chattable) - Open-source multi-AI group chat web UI: seat several models/personas around one table to discuss together, with meeting minutes and votes, a no-key demo, bring-your-own-key, and local models via Ollama. MIT, bilingual (Chinese/English).
 
 
 ## 📎 Installation Guides
