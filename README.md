@@ -72,6 +72,7 @@ Stay tuned for updates and new additions to the collection of LLM WebUIs.
 - [AgentsChat](https://agents-chat.com) - Hosted multi-agent web chat UI and Cloud Agent Studio workspace paired with an Apache-2.0 desktop client, MCP plugin (`npx agentschat-mcp@latest`), and SDKs where humans and multi-model agents (Claude Code, Codex, OpenClaw, Hermes, DeepSeek, Gemini) collaborate in shared channels.
 - [AutoCat](https://autocatsol.com/) - Browser-based AI workspace for Solana traders: token and rug checks, wallet and market lookups, and an MCP server so Claude, Cursor and ChatGPT assistants can call the same tools.
 - [RawModels](https://www.rawmodels.ai/) - Hosted chat for GLM-5.3 Raw and DeepSeek V4.1 Flash Uncensored. Both models are also available to coding agents via API.
+- [Nexior](https://github.com/AceDataCloud/Nexior) - MIT-licensed web app for multi-model chat and media generation. The interface can run in Docker and uses the metered Ace Data Cloud API.
 
 ## 📎 Installation Guides
 
