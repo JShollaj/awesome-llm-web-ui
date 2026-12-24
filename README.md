@@ -73,6 +73,7 @@ Stay tuned for updates and new additions to the collection of LLM WebUIs.
 - [AutoCat](https://autocatsol.com/) - Browser-based AI workspace for Solana traders: token and rug checks, wallet and market lookups, and an MCP server so Claude, Cursor and ChatGPT assistants can call the same tools.
 - [RawModels](https://www.rawmodels.ai/) - Hosted chat for GLM-5.3 Raw and DeepSeek V4.1 Flash Uncensored. Both models are also available to coding agents via API.
 - [Nexior](https://github.com/AceDataCloud/Nexior) - MIT-licensed web app for multi-model chat and media generation. The interface can run in Docker and uses the metered Ace Data Cloud API.
+- [Health Vietnam](https://healthvietnam.com/en/chat) - Multilingual clinical education chat web UI, 60 browser-private health calculators, 52 evidence-based health quizzes across 28 specialties, and 134,700+ Vietnam medical & BHYT facilities, paired with a zero-auth Streamable HTTP MCP server (`https://healthvietnam.com/mcp`, 12 read-only tools), 5 installable `SKILL.md` skills, and public [Methodology Centers](https://healthvietnam.com/en/tools/methodology) ([GitHub](https://github.com/healthvietnam/healthvietnam.com); Zero-PHI, educational reference only).
 
 ## 📎 Installation Guides
 
