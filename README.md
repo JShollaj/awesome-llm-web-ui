@@ -60,7 +60,8 @@ Stay tuned for updates and new additions to the collection of LLM WebUIs.
 - [Creatos](https://creatos.io)
 - [next-vibe (unbottled.ai)](https://github.com/techfreaque/next-vibe)
 - [Whizi](https://whizi.io/) - Web, iOS and Android chat UI for GPT, Claude, Gemini, Grok and 280+ other models, with file chat and image and video generation.
-- [ezragodev/modevc-radar-mcp](https://github.com/ezragodev/modevc-radar-mcp) - MIT-licensed MCP server providing structured VC directory lookups, SEC Form D/ADV queries, and LLM token cost calculators (`https://modevc.com/api/mcp`).
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat, no sign-up, with free models S1 Mini/S1/S1 Pro/S2/Coder/S3 plus premium S4/S4.1, API available, tools and reasoning supported, all models trained by Seb AI Inc.
+-[ezragodev/modevc-radar-mcp](https://github.com/ezragodev/modevc-radar-mcp) - MIT-licensed MCP server providing structured VC directory lookups, SEC Form D/ADV queries, and LLM token cost calculators (`https://modevc.com/api/mcp`).
 - [Morse](https://trymorse.ai/) - Web chat UI for a catalog led by uncensored open-weight models (GLM, DeepSeek, Kimi, Gemma) alongside standard ones; private, with zero data retention on every model, and the same models through an OpenAI-compatible API.
 - [Detent UI](https://github.com/ds-spec/detent-ui) - MIT-licensed React components for building LLM chat UIs: prompt box, model picker, voice note and agent diff review, installed with the shadcn CLI.
 - [NotHoly](https://notholy.com/) - Web chat UI for abliterated and uncensored models aimed at offensive security work; the same models are available through an OpenAI-compatible and Anthropic-compatible API.
