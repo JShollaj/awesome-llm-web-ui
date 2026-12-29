@@ -76,6 +76,7 @@ Stay tuned for updates and new additions to the collection of LLM WebUIs.
 - [Health Vietnam](https://healthvietnam.com/en/chat) - Multilingual clinical education chat web UI, 60 browser-private health calculators, 52 evidence-based health quizzes across 28 specialties, and 134,700+ Vietnam medical & BHYT facilities, paired with a zero-auth Streamable HTTP MCP server (`https://healthvietnam.com/mcp`, 12 read-only tools), 5 installable `SKILL.md` skills, and public [Methodology Centers](https://healthvietnam.com/en/tools/methodology) ([GitHub](https://github.com/healthvietnam/healthvietnam.com); Zero-PHI, educational reference only).
 - [Alook](https://alook.ai) - Free, open-source (Apache-2.0) multiplayer team & community chat workspace where teammates connect local Claude Code, Codex, OpenCode, and Gemini CLI agents into shared channels with explicit `@mention` routing and zero token markup ([GitHub](https://github.com/alookai/alook)).
 - [Arcmira](https://arcmira.com) - YouTube transcript search, chat web UI, and monitoring for AI agents via API and MCP.
+- [MartLLM](https://martllm.com/?ref=agent:awesome-llm-web-ui) - Hosted web playground that runs one prompt on several models side by side (pictures, videos, music, 3D models and text answers) and shows the price before each run; the same models through an OpenAI-compatible API and a keyless remote MCP server for model prices and quotes (`https://api.martllm.com/mcp/public`).
 
 ## 📎 Installation Guides
 
