@@ -77,6 +77,7 @@ Stay tuned for updates and new additions to the collection of LLM WebUIs.
 - [Alook](https://alook.ai) - Free, open-source (Apache-2.0) multiplayer team & community chat workspace where teammates connect local Claude Code, Codex, OpenCode, and Gemini CLI agents into shared channels with explicit `@mention` routing and zero token markup ([GitHub](https://github.com/alookai/alook)).
 - [Arcmira](https://arcmira.com) - YouTube transcript search, chat web UI, and monitoring for AI agents via API and MCP.
 - [MartLLM](https://martllm.com/?ref=agent:awesome-llm-web-ui) - Hosted web playground that runs one prompt on several models side by side (pictures, videos, music, 3D models and text answers) and shows the price before each run; the same models through an OpenAI-compatible API and a keyless remote MCP server for model prices and quotes (`https://api.martllm.com/mcp/public`).
+- [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) - Open-source native cross-platform workspace and Web UI for OpenCode V2 built in Rust and Rune (zero Electron, MIT), with parallel multi-project sessions, recursive Missions, Git worktrees, per-tab web preview, and HTTPS-encrypted Android/iOS remote control.
 
 ## 📎 Installation Guides
 
